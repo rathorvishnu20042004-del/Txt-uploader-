@@ -1142,4 +1142,12 @@ async def text_handler(bot: Client, m: Message):
 
 
 
-bot.run()
+try:
+    print("BOT STARTING...", flush=True)
+    bot.run()
+    print("BOT STOPPED!", flush=True)
+
+except Exception as e:
+    import traceback
+    traceback.print_exc()
+    print("BOT ERROR:", repr(e), flush=True)
