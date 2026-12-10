@@ -1,16 +1,1 @@
-Flask
-pyrogram
-TgCrypto
-pyromod
-gunicorn
-m3u8
-pytz
-requests
-yt-dlp
-cloudscraper
-pycryptodome
-beautifulsoup4
-aiohttp
-pytube
-aiofiles
-ffmpeg-python
+-r sainibots.txt
